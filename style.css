@@ -1,0 +1,72 @@
+:root {
+  --primary: #4f46e5;
+  --secondary: #06b6d4;
+  --dark: #0f172a;
+  --light: #f8fafc;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--light);
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, var(--dark), #1e293b);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(120deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 90px 20px;
+  text-align: center;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.hero p {
+  opacity: 0.9;
+}
+
+/* Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  transition: 0.3s;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.glass-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Section spacing */
+.section {
+  padding: 60px 20px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--primary);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #3730a3;
+}
+
+/* Footer */
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
